@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.alflebear.cn/sitemap.xml
